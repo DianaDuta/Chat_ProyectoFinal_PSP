@@ -61,7 +61,7 @@ src/
                 └── common/                       # Clases de utilidad compartida
                     ├── Message.java              # Objeto de transferencia de datos.
                     └── MessageType.java          # Enumerado de tipos de eventos.
-
+```
 ## Instalación y Ejecución
 
 ### Requisitos Previos
