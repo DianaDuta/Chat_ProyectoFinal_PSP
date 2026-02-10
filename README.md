@@ -38,7 +38,7 @@ El sistema está construido íntegramente en Java y destaca por las siguientes i
 ## Estructura del Proyecto
 
 El código fuente se organiza bajo el paquete `com.diana.Chat.PSP`, separando claramente las responsabilidades en tres capas:
-
+```text
 src/
 └── com/
     └── diana/
